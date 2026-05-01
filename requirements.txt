@@ -1,0 +1,10 @@
+langchain 
+langchain-core 
+langchain-community 
+pypdf 
+pymupdf 
+sentence-transformers # For embedding models
+faiss-cpu # For vector search
+chromadb # For vector database
+langchain-groq # For Groq LLM integration
+python-dotenv # For environment variable management
